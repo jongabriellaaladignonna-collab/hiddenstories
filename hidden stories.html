@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Stories: The Unseen in Filipino Life</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=EB+Garamond:ital@0;1&family=Great+Vibes&family=Libre+Baskerville&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --ivory: #F5E9DA;
+            --sepia: #8B6F47;
+            --dusty-rose: #C9A9A6;
+            --muted-gold: #C2A878;
+            --charcoal: #3A3A3A;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--ivory);
+            color: var(--charcoal);
+            font-family: 'EB Garamond', serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Vintage Paper Texture Overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+            opacity: 0.4;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 15%;
+            background: radial-gradient(circle, rgba(245,233,218,0) 0%, rgba(139,111,71,0.1) 100%);
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            color: var(--sepia);
+            margin-bottom: 10px;
+        }
+
+        .title-explanation {
+            max-width: 700px;
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            color: var(--charcoal);
+            border-top: 1px solid var(--muted-gold);
+            padding-top: 20px;
+        }
+
+        /* Curator Section */
+        .curators {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 0.9rem;
+            margin-top: 40px;
+            letter-spacing: 2px;
+            color: var(--sepia);
+        }
+
+        /* Exhibit Container */
+        .exhibit-section {
+            padding: 100px 10%;
+            max-width: 1400px;
+            margin: 0 auto;
+            border-bottom: 1px dashed var(--sepia);
+        }
+
+        .art-display {
+            display: flex;
+            gap: 60px;
+            align-items: flex-start;
+            margin-bottom: 40px;
+        }
+
+        .exhibit-section:nth-child(even) .art-display { flex-direction: row-reverse; }
+
+        /* Frame Styling */
+        .painting-frame {
+            flex: 1.2;
+            background: #222;
+            padding: 15px;
+            border: 12px solid var(--muted-gold);
+            outline: 1px solid var(--sepia);
+            box-shadow: 15px 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .painting-frame img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: contrast(1.05) sepia(5%);
+        }
+
+        /* Text Content Styling */
+        .story-content { flex: 1; }
+
+        .story-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--sepia);
+            margin-bottom: 5px;
+        }
+
+        .tech-specs {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--sepia);
+            margin-bottom: 25px;
+            border-left: 3px solid var(--muted-gold);
+            padding-left: 15px;
+        }
+
+        .curatorial-note {
+            font-size: 1.1rem;
+            text-align: justify;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .quote {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.2rem;
+            color: var(--dusty-rose);
+            margin-top: 30px;
+            display: block;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 1024px) {
+            .art-display, .exhibit-section:nth-child(even) .art-display {
+                flex-direction: column;
+                align-items: center;
+            }
+            .story-content { text-align: center; }
+            .tech-specs { border-left: none; border-top: 1px solid var(--muted-gold); padding: 10px 0; }
+        }
+
+        footer {
+            padding: 100px 10%;
+            background: var(--sepia);
+            color: var(--ivory);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Hidden Stories</h1>
+        <p style="font-size: 1.5rem; letter-spacing: 3px;">The Unseen in Filipino Life</p>
+        
+        <div class="title-explanation">
+            “Hidden Stories: The Unseen in Filipino Life” refers to the parts of Filipino life that are often ignored, unnoticed, or not talked about. These are the everyday struggles, emotions, and experiences of the Filipino people that lie beneath the surface of modern society.
+        </div>
+
+        <div class="curators">
+            LADIGNON, JON GABRIEL, D. | NAKANISHI, HIKARU, B. | LOGRO, JHIMUEL<br>
+            EBRA, FARHANNAH | ATAZAR, KING ANGELO
+        </div>
+    </header>
+
+    <section class="exhibit-section">
+        <div class="art-display">
+            <div class="painting-frame">
+                <img src="Madonna of the Slums (1950).jpg" alt="Madonna of the Slums">
+            </div>
+            <div class="story-content">
+                <h2>Madonna of the Slums</h2>
+                <div class="tech-specs">
+                    Artist: Vicente Manansala<br>
+                    Year: 1950 | Medium: Oil on canvas<br>
+                    Dimensions: Approx. 114 cm × 89 cm
+                </div>
+                <div class="curatorial-note">
+                    Created during post-war rebuilding, Manansala’s masterpiece portrays a mother and child in a slum environment, integrating religious symbolism with Filipino daily life. Using his trademark <strong>transparent cubism</strong>, he layers geometric shapes and muted tones to show the resilience of families. It is a profound representation of how faith, love, and dignity endure despite hardship.
+                </div>
+                <span class="quote">"Compassion in the face of hardship."</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="exhibit-section">
+        <div class="art-display">
+            <div class="painting-frame">
+                <img src="The Builders (1976).jpg" alt="The Builders">
+            </div>
+            <div class="story-content">
+                <h2>The Builders</h2>
+                <div class="tech-specs">
+                    Artist: Victorio Edades<br>
+                    Year: 1928 (Exhibited) | Medium: Oil on Canvas<br>
+                    Dimensions: Approx. 1,050 x 3,670 cm
+                </div>
+                <div class="curatorial-note">
+                    Edades shocked the public by rejecting Amorsolo’s idyllic countryside. Here, builders work as an anonymous semicircular mesh of bodies. With bold contours and rough textures, Edades captures the <strong>essence of labor</strong> through body contortions rather than realistic features. The shades of gray and brown emphasize the gritty reality of construction.
+                </div>
+                <span class="quote">"Essence through contortion."</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="exhibit-section">
+        <div class="art-display">
+            <div class="painting-frame">
+                <img src="Desaparecidos (1980s).jpeg" alt="Desaparecidos">
+            </div>
+            <div class="story-content">
+                <h2>Desaparecidos</h2>
+                <div class="tech-specs">
+                    Artist: Antipas Delotavo<br>
+                    Year: 1980s | Medium: Acrylic on canvas<br>
+                    Dimensions: Varies
+                </div>
+                <div class="curatorial-note">
+                    Emerging from the politically charged Martial Law era, this work serves as a form of protest and remembrance for those vanished. Delotavo uses stark contrasts and distorted human forms to create tension. The <strong>fragmented composition</strong> mirrors the fractured lives of the victims, resisting the erasure of history.
+                </div>
+                <span class="quote">"Art as a form of protest and memory."</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="exhibit-section">
+        <div class="art-display">
+            <div class="painting-frame">
+                <img src="Sabel (1960s).jpg" alt="Sabel">
+            </div>
+            <div class="story-content">
+                <h2>Sabel</h2>
+                <div class="tech-specs">
+                    Artist: Benedicto Cabrera (BenCab)<br>
+                    Year: 1960s–present | Medium: Mixed Media<br>
+                    Dimensions: Varies
+                </div>
+                <div class="curatorial-note">
+                    Based on a real homeless woman from Baguio, Sabel evolved into a symbol of freedom, displacement, and marginalization. Her identity is blurred by fluid, fabric-like forms, making her both specific and universal. She challenges viewers to see <strong>humanity beyond appearances</strong> on society's margins.
+                </div>
+                <span class="quote">"A powerful symbol of the marginalized."</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="exhibit-section">
+        <div class="art-display">
+            <div class="painting-frame">
+                <img src="Jeepneys (1965).jpg" alt="Jeepneys">
+            </div>
+            <div class="story-content">
+                <h2>Jeepneys</h2>
+                <div class="tech-specs">
+                    Artist: Vicente Manansala (Featured)<br>
+                    Year: 1965 | Medium: Oil on canvas<br>
+                    Dimensions: Varies
+                </div>
+                <div class="curatorial-note">
+                    Repurposed from U.S. military vehicles, the jeepney is an icon of Filipino ingenuity. These artworks celebrate the energy and chaos of the streets. Through vibrant hues and crowded compositions, the jeepney becomes a <strong>shared space</strong> where stories intersect and the rhythms of everyday existence become visible.
+                </div>
+                <span class="quote">"Icon of ingenuity and urban identity."</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>Exhibit Closing</h3>
+        <p>A digital archive preserved for the reflection of Filipino life.</p>
+        <p style="margin-top:20px; font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Hidden Stories Archive</p>
+    </footer>
+
+</body>
+</html>
